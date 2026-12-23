@@ -6,14 +6,14 @@
     <description>Verbose for Mac: tagged releases, plus beta builds of main.</description>
     <language>en</language>
     <item>
-      <title>Verbose beta 364</title>
-      <pubDate>Sat, 21 Nov 2026 06:04:30 GMT</pubDate>
+      <title>Verbose beta 370</title>
+      <pubDate>Wed, 23 Dec 2026 15:25:23 GMT</pubDate>
       <sparkle:channel>beta</sparkle:channel>
-      <sparkle:version>364</sparkle:version>
+      <sparkle:version>370</sparkle:version>
       <sparkle:shortVersionString>1.0 beta</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;Recent dictations on the Mac&lt;/h3&gt;&lt;h4&gt;Mac&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Home shows your three newest dictations. Click one to copy it. The section sits above Recent recordings. See all opens Dictations, and Edit Home hides or moves it.&lt;/li&gt;&lt;li&gt;The Library's filter row has a Dictations chip. Click a dictation to copy it. Dictations list by day, newest first. Copy turns into Copied when the words are on the clipboard.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/stumpandroot/verbose-updates/releases/tag/beta-364"&gt;Release notes on GitHub&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/stumpandroot/verbose-updates/releases/download/beta-364/Verbose.dmg" length="108676391" type="application/octet-stream" sparkle:edSignature="wGbf8KhcgfMRla95QuMH0WdlEsVGLF5W0LMajWFYYFWCU+oryHSTmB5uLx6q7/TlQ66kROiW2t1it/Hl6ZVtAg==" />
+      <description>&lt;h3&gt;Speakers in long meetings&lt;/h3&gt;&lt;h4&gt;Mac&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;When your iPhone can't finish finding speakers, your Mac does it. It needs iCloud sync on and Verbose open on the Mac. Tap Try here to use the iPhone again.&lt;/li&gt;&lt;li&gt;Cancel Find Speakers and the transcript stays as it was.&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;Also on iPhone&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Lock your iPhone while Verbose finds the speakers in a long recording.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/stumpandroot/verbose-updates/releases/tag/beta-370"&gt;Release notes on GitHub&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/stumpandroot/verbose-updates/releases/download/beta-370/Verbose.dmg" length="108675284" type="application/octet-stream" sparkle:edSignature="mmb21Zvb97xHGWKLXj1qOD6tEQh9iYoifOd6uX7ipoeVB5gD6a/ifuI8+veKjU3bGSofLwT2Ws/no3iyHle5Aw==" />
     </item>
   </channel>
 </rss>
