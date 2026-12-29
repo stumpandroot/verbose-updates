@@ -6,14 +6,14 @@
     <description>Verbose for Mac: tagged releases, plus beta builds of main.</description>
     <language>en</language>
     <item>
-      <title>Verbose beta 370</title>
-      <pubDate>Wed, 23 Dec 2026 15:25:23 GMT</pubDate>
+      <title>Verbose beta 372</title>
+      <pubDate>Tue, 29 Dec 2026 23:29:53 GMT</pubDate>
       <sparkle:channel>beta</sparkle:channel>
-      <sparkle:version>370</sparkle:version>
+      <sparkle:version>372</sparkle:version>
       <sparkle:shortVersionString>1.0 beta</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;Speakers in long meetings&lt;/h3&gt;&lt;h4&gt;Mac&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;When your iPhone can't finish finding speakers, your Mac does it. It needs iCloud sync on and Verbose open on the Mac. Tap Try here to use the iPhone again.&lt;/li&gt;&lt;li&gt;Cancel Find Speakers and the transcript stays as it was.&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;Also on iPhone&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Lock your iPhone while Verbose finds the speakers in a long recording.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/stumpandroot/verbose-updates/releases/tag/beta-370"&gt;Release notes on GitHub&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/stumpandroot/verbose-updates/releases/download/beta-370/Verbose.dmg" length="108675284" type="application/octet-stream" sparkle:edSignature="mmb21Zvb97xHGWKLXj1qOD6tEQh9iYoifOd6uX7ipoeVB5gD6a/ifuI8+veKjU3bGSofLwT2Ws/no3iyHle5Aw==" />
+      <description>&lt;h3&gt;Calls on Bluetooth headphones&lt;/h3&gt;&lt;h4&gt;Mac&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Record a call on Bluetooth headphones and keep both sides to the end. The other person's side came out too fast and stopped a third of the way through.&lt;/li&gt;&lt;li&gt;Share your screen on a call that Verbose is recording. A quiet start to a call could make the Mac's screen-sharing picker close.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/stumpandroot/verbose-updates/releases/tag/beta-372"&gt;Release notes on GitHub&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/stumpandroot/verbose-updates/releases/download/beta-372/Verbose.dmg" length="108680326" type="application/octet-stream" sparkle:edSignature="mfW+m34ATRXY7AmtZ/zX/fksa9nUV2pvMRrQ+cf8UrtrnK8C3ZSRhu/LOuUvJB5y91kOgr+56N4TXUWN1A/yAg==" />
     </item>
   </channel>
 </rss>
