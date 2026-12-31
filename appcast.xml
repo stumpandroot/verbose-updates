@@ -6,14 +6,14 @@
     <description>Verbose for Mac: tagged releases, plus beta builds of main.</description>
     <language>en</language>
     <item>
-      <title>Verbose beta 372</title>
-      <pubDate>Tue, 29 Dec 2026 23:29:53 GMT</pubDate>
+      <title>Verbose beta 373</title>
+      <pubDate>Thu, 31 Dec 2026 17:09:21 GMT</pubDate>
       <sparkle:channel>beta</sparkle:channel>
-      <sparkle:version>372</sparkle:version>
+      <sparkle:version>373</sparkle:version>
       <sparkle:shortVersionString>1.0 beta</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;Calls on Bluetooth headphones&lt;/h3&gt;&lt;h4&gt;Mac&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Record a call on Bluetooth headphones and keep both sides to the end. The other person's side came out too fast and stopped a third of the way through.&lt;/li&gt;&lt;li&gt;Share your screen on a call that Verbose is recording. A quiet start to a call could make the Mac's screen-sharing picker close.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/stumpandroot/verbose-updates/releases/tag/beta-372"&gt;Release notes on GitHub&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://github.com/stumpandroot/verbose-updates/releases/download/beta-372/Verbose.dmg" length="108680326" type="application/octet-stream" sparkle:edSignature="mfW+m34ATRXY7AmtZ/zX/fksa9nUV2pvMRrQ+cf8UrtrnK8C3ZSRhu/LOuUvJB5y91kOgr+56N4TXUWN1A/yAg==" />
+      <description>&lt;h3&gt;Dictate without holding the key&lt;/h3&gt;&lt;h4&gt;Mac&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Double-tap the dictation key, let go, and talk as long as you like. Tap it again to paste. Holding the key while you talk works as before.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;a href="https://github.com/stumpandroot/verbose-updates/releases/tag/beta-373"&gt;Release notes on GitHub&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://github.com/stumpandroot/verbose-updates/releases/download/beta-373/Verbose.dmg" length="108704755" type="application/octet-stream" sparkle:edSignature="f463V+PvmREmd96OEg/D7qHWW1tD//T4ks8pm7gV2NQ4oQ+EwFYM/5Ckc2EpXJkFs1Ccf65UpNeklgyWdKLeDA==" />
     </item>
   </channel>
 </rss>
